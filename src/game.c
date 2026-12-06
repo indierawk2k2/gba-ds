@@ -7462,6 +7462,12 @@ static enum GameExit game_run_inner(Config* c, const char* rom, bool fromLibrary
 				case HK_BAR: bar_toggle(); break;
 				/* (the pause menu, as HOME: for a pad whose HOME the system keeps) */
 				case HK_MENU: open_menu(), comboOpened = true; break;
+				/* (Show FPS, as the Speed page's row: kept, in the layer in force) */
+				case HK_FPS:
+					cfg->showFps = !cfg->showFps;
+					commit_current("show_fps");
+					ui_osd("%s", cfg->showFps ? tr("Show FPS: On") : tr("Show FPS: Off"));
+					break;
 				case HK_SWAP: swap_screens(); break;
 				case HK_TOGGLE: if (ww.dial) ww_switch(); else toggle_press(); break;
 				/* (on until pressed again; the other one stops) */

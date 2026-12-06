@@ -122,6 +122,7 @@ How the Metroid map screens are tidied:
 | `hotkey_rewind_toggle` | `none` | Hotkey + this button starts rewinding until it's pressed again (or `none`). |
 | `hotkey_fast_forward_toggle` | `none` | Hotkey + this button starts fast-forwarding until it's pressed again (or `none`). |
 | `hotkey_menu` | `none` | Hotkey + this button opens the pause menu, as HOME does (for a pad whose HOME or BACK the system keeps, or to match another emulator's buttons). |
+| `hotkey_show_fps` | `none` | Hotkey + this button turns `show_fps` (the frame counter above the game) on and off, as the Speed page's Show FPS does; kept for the next time. |
 | `rewind_button` | `l2` | The button held to rewind, on its own or with the hotkey button (any of the buttons above but HOME and the hotkey button, or `none`). The game doesn't get it. |
 | `fast_forward_button` | `r2` | The button held to fast-forward, as `rewind_button`. |
 | `home_button` | `-1` | If HOME does nothing: launch once with `GBADS_DEBUG=1` (see [[Troubleshooting]]), press HOME, and put the "raw joystick ... button N" number from `gba-ds.log` here. |

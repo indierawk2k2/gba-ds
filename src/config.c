@@ -12,8 +12,8 @@
 const char* const filterNames[FILTER_COUNT] = { "0", "1", "scale2x", "scale4x", "hq2x", "mmpx", "xbr-lv2", "xbr-lv3", "omniscale" }; /* gba-ds.cfg's "smooth" */
 const char* const shaderNames[SH_COUNT] = { N_("off"), "grid", "scanlines", "soft", "subpixels-light", "subpixels", "subpixels-strong" };
 const char* const hotkeyNames[HK_COUNT] = { "quit", "close_game", "save_state", "load_state", "quick_menu", "swap_screens", "shader", "toggle",
-	                                          "rewind_toggle", "fast_forward_toggle", "menu" };
-static const char* const hotkeyDefaults[HK_COUNT] = { "start", "b", "r", "l", "x", "up", "down", "a", "none", "none", "none" };
+	                                          "rewind_toggle", "fast_forward_toggle", "menu", "show_fps" };
+static const char* const hotkeyDefaults[HK_COUNT] = { "start", "b", "r", "l", "x", "up", "down", "a", "none", "none", "none", "none" };
 const char* const holdNames[HOLD_COUNT] = { "rewind_button", "fast_forward_button" };
 static const char* const holdDefaults[HOLD_COUNT] = { "l2", "r2" };
 
@@ -299,7 +299,7 @@ static bool set_option(Config* c, const char* key, const char* val) {
 	INT("solar_level", solarLevel)
 	BOOL("ab_swap", abSwap)
 	STR("hotkey", hotkey)
-	if (!strcmp(key, "hotkey_fps")) return true; /* (a test build's: the quick menu has the FPS counter) */
+	if (!strcmp(key, "hotkey_fps")) return true; /* (a test build's: the quick menu has the FPS counter; hotkey_show_fps is the on/off one) */
 	if (!strncmp(key, "hotkey_", 7)) {
 		for (int i = 0; i < HK_COUNT; ++i) {
 			if (strcmp(key + 7, hotkeyNames[i])) continue;
@@ -572,7 +572,8 @@ void config_usage(const char* argv0) {
 	        "  --ab-swap              GBA A on the bottom face button\n"
 	        "  --hotkey=home|select|start|l3|r3   the hotkey button, held with another for a shortcut\n"
 	        "  --hotkey-quit=BUTTON (and -close-game, -save-state, -load-state, -quick-menu, -swap-screens, -shader,\n"
-	        "                         -toggle, -rewind-toggle, -fast-forward-toggle, -menu)\n"
+	        "                         -toggle, -rewind-toggle, -fast-forward-toggle, -menu,\n"
+	        "                         -show-fps)\n"
 	        "                         each shortcut's button (a, b, x, y, l, r, l2, r2, select,\n"
 	        "                         start, l3, r3, up, down, left, right) or none\n"
 	        "  --rewind-button=BUTTON, --fast-forward-button=BUTTON   held to rewind / fast-forward\n"
