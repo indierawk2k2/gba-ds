@@ -21,7 +21,8 @@ static const char* const btnTitles[B_COUNT] = { "A", "B", "X", "Y", "Start", "Se
 	                                            N_("Up"), N_("Down"), N_("Left"), N_("Right"), "R3"};
 static const char* const actionTitles[HK_COUNT] = { N_("Close emulator"), N_("Close game"), N_("Quick save state"), N_("Quick load state"), N_("Open quick menu"), N_("Swap screens"),
                                                     N_("Toggle selected shader"), N_("Turn second screen"), N_("Rewind on/off"), N_("Fast forward on/off"),
-                                                    N_("Open pause menu"), N_("Show FPS on/off")};
+                                                    N_("Open pause menu"), N_("Show FPS on/off"),
+                                                    N_("Next state slot"), N_("Previous state slot")};
 static const char* const holdTitles[HOLD_COUNT] = { N_("Rewind (hold)"), N_("Fast forward (hold)")};
 
 static int btn_by_name(const char* s) {
@@ -94,7 +95,8 @@ static const SDL_Color C_GOLD = { 232, 200, 120, 255 };
  * and Done sit side by side under it. sel / listen are positions in it (or
  * P_RESET, P_DONE). */
 enum { E_MOD = 0, E_ACT = 1, E_HOLD = 1 + HK_COUNT, N_LIST = 1 + HK_COUNT + HOLD_COUNT };
-static const int listOrder[N_LIST] = { E_MOD, E_ACT + HK_QUIT, E_ACT + HK_GAME, E_ACT + HK_SAVE, E_ACT + HK_LOAD, E_ACT + HK_BAR, E_ACT + HK_MENU,
+static const int listOrder[N_LIST] = { E_MOD, E_ACT + HK_QUIT, E_ACT + HK_GAME, E_ACT + HK_SAVE, E_ACT + HK_LOAD, E_ACT + HK_SLOT_PREV,
+	                                   E_ACT + HK_SLOT_NEXT, E_ACT + HK_BAR, E_ACT + HK_MENU,
 	                                   E_ACT + HK_SWAP, E_ACT + HK_SHADER, E_ACT + HK_TOGGLE, E_ACT + HK_FPS, E_HOLD + HOLD_REWIND,
 	                                   E_ACT + HK_REWIND_TOGGLE, E_HOLD + HOLD_FF, E_ACT + HK_FF_TOGGLE };
 enum { P_RESET = N_LIST, P_DONE, N_POS };
@@ -188,6 +190,8 @@ static void draw(int scr, const View_* v) {
 		foot = N_("Select or Start still reach the game when tapped on their own, L3 still opens the quick menu");
 	} else if (selE >= E_HOLD) {
 		foot = N_("Held on its own or with the hotkey button. The game doesn't get this button");
+	} else if (selE == E_ACT + HK_SLOT_NEXT || selE == E_ACT + HK_SLOT_PREV) {
+		foot = N_("The pause menu's slot, which Save State and Load State use");
 	} else if (selE == E_ACT + HK_REWIND_TOGGLE || selE == E_ACT + HK_FF_TOGGLE) {
 		foot = N_("Press once to start, again to stop");
 	} else if (v->sel == P_RESET) {

@@ -83,7 +83,7 @@ msgid_plural "%d RetroArch states here"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/game.c:4907 src/game.c:7136 src/game.c:7469 src/game.c:7486 ...
+#: src/game.c:4907 src/game.c:7136 src/game.c:7469 src/game.c:7475 ...
 #, c-format
 msgid "%s"
 msgstr ""
@@ -98,22 +98,22 @@ msgstr ""
 msgid "%s (beside the ROM)"
 msgstr ""
 
-#: src/hotkeys.c:194
+#: src/hotkeys.c:198
 #, c-format
 msgid "%s as the hotkey button, with Start, B, R1, L1, X, Up, Down and A; L2 and R2 held"
 msgstr ""
 
-#: src/hotkeys.c:231 src/hotkeys.c:236
+#: src/hotkeys.c:235 src/hotkeys.c:240
 #, c-format
 msgid "%s has no button now"
 msgstr ""
 
-#: src/hotkeys.c:230
+#: src/hotkeys.c:234
 #, c-format
 msgid "%s is now Start + Select"
 msgstr ""
 
-#: src/hotkeys.c:241
+#: src/hotkeys.c:245
 #, c-format
 msgid "%s opens the menu: press another button"
 msgstr ""
@@ -123,7 +123,7 @@ msgstr ""
 msgid "%s v%s. Restarting..."
 msgstr ""
 
-#: src/hotkeys.c:255 src/hotkeys.c:265
+#: src/hotkeys.c:259 src/hotkeys.c:269
 #, c-format
 msgid "%s was %s's: that has no button now"
 msgstr ""
@@ -133,7 +133,7 @@ msgstr ""
 msgid "%s, %s"
 msgstr ""
 
-#: src/hotkeys.c:185
+#: src/hotkeys.c:187
 #, c-format
 msgid "%s, Select, Start, L3 or R3. Tap to keep it as it is"
 msgstr ""
@@ -473,7 +473,7 @@ msgstr ""
 msgid "Back online"
 msgstr ""
 
-#: src/hotkeys.c:408
+#: src/hotkeys.c:412
 #, c-format
 msgid "Back to %s and the buttons it started with"
 msgstr ""
@@ -930,7 +930,7 @@ msgstr ""
 msgid "DMG"
 msgstr ""
 
-#: src/game.c:1965 src/game.c:3092 src/hotkeys.c:148
+#: src/game.c:1965 src/game.c:3092 src/hotkeys.c:150
 msgid "Done"
 msgstr ""
 
@@ -1040,15 +1040,15 @@ msgstr ""
 msgid "Fast forward"
 msgstr ""
 
-#: src/hotkeys.c:25
+#: src/hotkeys.c:26
 msgid "Fast forward (hold)"
 msgstr ""
 
-#: src/game.c:7481
+#: src/game.c:7487
 msgid "Fast forward is off in the settings."
 msgstr ""
 
-#: src/game.c:7480
+#: src/game.c:7486
 msgid "Fast forward isn't available in hardcore mode."
 msgstr ""
 
@@ -1479,7 +1479,7 @@ msgstr ""
 msgid "Heavy: not yet tried on this device's graphics chip, so it may not run at full speed."
 msgstr ""
 
-#: src/hotkeys.c:190
+#: src/hotkeys.c:192
 msgid "Held on its own or with the hotkey button. The game doesn't get this button"
 msgstr ""
 
@@ -1519,11 +1519,11 @@ msgstr ""
 msgid "HOME key only"
 msgstr ""
 
-#: src/hotkeys.c:113
+#: src/hotkeys.c:115
 msgid "Hotkey button"
 msgstr ""
 
-#: src/hotkeys.c:140 src/library.c:2451
+#: src/hotkeys.c:142 src/library.c:2451
 msgid "Hotkeys"
 msgstr ""
 
@@ -1563,7 +1563,7 @@ msgstr ""
 msgid "hue"
 msgstr ""
 
-#: src/hotkeys.c:141
+#: src/hotkeys.c:143
 msgid "In a game, hold the hotkey button and press another"
 msgstr ""
 
@@ -1624,12 +1624,12 @@ msgstr ""
 msgid "Keep saves next to the games"
 msgstr ""
 
-#: src/hotkeys.c:184
+#: src/hotkeys.c:186
 #, c-format
 msgid "Kept as it was in %d s if nothing is pressed"
 msgstr ""
 
-#: src/hotkeys.c:196
+#: src/hotkeys.c:200
 msgid "Kept for every game"
 msgstr ""
 
@@ -1912,6 +1912,10 @@ msgstr ""
 msgid "New"
 msgstr ""
 
+#: src/hotkeys.c:25
+msgid "Next state slot"
+msgstr ""
+
 #: src/ra.c:1331
 #, c-format
 msgid "No achievements for this ROM (MD5 %s)"
@@ -1969,7 +1973,7 @@ msgstr ""
 msgid "No supported games in"
 msgstr ""
 
-#: src/config.c:621 src/hotkeys.c:160
+#: src/config.c:621 src/hotkeys.c:162
 msgid "None"
 msgstr ""
 
@@ -2353,7 +2357,7 @@ msgstr ""
 msgid "Press %s"
 msgstr ""
 
-#: src/hotkeys.c:158
+#: src/hotkeys.c:160
 msgid "Press a button"
 msgstr ""
 
@@ -2369,7 +2373,7 @@ msgstr ""
 msgid "Press Back to finish, keeping the keys set so far"
 msgstr ""
 
-#: src/hotkeys.c:192
+#: src/hotkeys.c:196
 msgid "Press once to start, again to stop"
 msgstr ""
 
@@ -2379,6 +2383,10 @@ msgstr ""
 
 #: src/mapper.c:45
 msgid "press the right stick in"
+msgstr ""
+
+#: src/hotkeys.c:25
+msgid "Previous state slot"
 msgstr ""
 
 #: src/config.c:609
@@ -2468,7 +2476,7 @@ msgstr ""
 msgid "Refresh cheats from libretro"
 msgstr ""
 
-#: src/hotkeys.c:148
+#: src/hotkeys.c:150
 msgid "Reset"
 msgstr ""
 
@@ -2581,15 +2589,15 @@ msgstr ""
 msgid "Rewind"
 msgstr ""
 
-#: src/hotkeys.c:25
+#: src/hotkeys.c:26
 msgid "Rewind (hold)"
 msgstr ""
 
-#: src/game.c:7476
+#: src/game.c:7482
 msgid "Rewind is off in the settings."
 msgstr ""
 
-#: src/game.c:7475
+#: src/game.c:7481
 msgid "Rewind isn't available in hardcore mode."
 msgstr ""
 
@@ -2837,7 +2845,7 @@ msgstr ""
 msgid "Select"
 msgstr ""
 
-#: src/hotkeys.c:188
+#: src/hotkeys.c:190
 msgid "Select or Start still reach the game when tapped on their own, L3 still opens the quick menu"
 msgstr ""
 
@@ -2886,15 +2894,15 @@ msgstr ""
 msgid "Shader: LCD Grid"
 msgstr ""
 
-#: src/game.c:2810 src/game.c:7493
+#: src/game.c:2810 src/game.c:7499
 msgid "Shader: Off"
 msgstr ""
 
-#: src/game.c:7486
+#: src/game.c:7492
 msgid "Shader: Off (scaling filter)"
 msgstr ""
 
-#: src/game.c:7493
+#: src/game.c:7499
 msgid "Shader: On"
 msgstr ""
 
@@ -2934,11 +2942,11 @@ msgstr ""
 msgid "Show FPS on/off"
 msgstr ""
 
-#: src/game.c:3777 src/game.c:7469
+#: src/game.c:3777 src/game.c:7475
 msgid "Show FPS: Off"
 msgstr ""
 
-#: src/game.c:3777 src/game.c:7469
+#: src/game.c:3777 src/game.c:7475
 msgid "Show FPS: On"
 msgstr ""
 
@@ -3273,7 +3281,7 @@ msgstr ""
 msgid "Tap the touchscreen to skip a button this device doesn't have"
 msgstr ""
 
-#: src/hotkeys.c:186
+#: src/hotkeys.c:188
 msgid "Tap to set none"
 msgstr ""
 
@@ -3307,7 +3315,7 @@ msgstr ""
 msgid "That's inside GBA DS's own folder: choose one outside it."
 msgstr ""
 
-#: src/hotkeys.c:245
+#: src/hotkeys.c:249
 msgid "That's the hotkey button: press another"
 msgstr ""
 
@@ -3339,7 +3347,7 @@ msgstr ""
 msgid "The GBA DS logo in the generated bezel."
 msgstr ""
 
-#: src/hotkeys.c:214
+#: src/hotkeys.c:218
 #, c-format
 msgid "The hotkey button can be %s, Select, Start, L3 or R3"
 msgstr ""
@@ -3378,6 +3386,10 @@ msgstr ""
 
 #: src/config.c:675
 msgid "The pattern over a Game Boy game: as set for GBA games, none, a grid, scanlines, soft cells, or a Game Boy's dot matrix with its shadows."
+msgstr ""
+
+#: src/hotkeys.c:194
+msgid "The pause menu's slot, which Save State and Load State use"
 msgstr ""
 
 #: src/mapper.c:33

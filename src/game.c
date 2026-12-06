@@ -7462,6 +7462,12 @@ static enum GameExit game_run_inner(Config* c, const char* rom, bool fromLibrary
 				case HK_BAR: bar_toggle(); break;
 				/* (the pause menu, as HOME: for a pad whose HOME the system keeps) */
 				case HK_MENU: open_menu(), comboOpened = true; break;
+				/* (the pause menu's slot, as its slot row's arrows: which, and what's in it) */
+				case HK_SLOT_NEXT:
+				case HK_SLOT_PREV:
+					slot_step(i == HK_SLOT_NEXT ? 1 : -1);
+					ui_osd("%s", slot_label());
+					break;
 				/* (Show FPS, as the Speed page's row: kept, in the layer in force) */
 				case HK_FPS:
 					cfg->showFps = !cfg->showFps;

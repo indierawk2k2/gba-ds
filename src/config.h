@@ -31,8 +31,10 @@ extern const char* const shaderNames[SH_COUNT]; /* gba-ds.cfg's names: off, grid
  * HK_FF_TOGGLE turn rewinding / fast-forwarding on until pressed again
  * (issue #88; no button at first). HK_MENU opens the pause menu, as HOME
  * does (for pads whose HOME the system keeps; no button at first). HK_FPS
- * turns Show FPS on and off (show_fps; no button at first). */
-enum { HK_QUIT, HK_GAME, HK_SAVE, HK_LOAD, HK_BAR, HK_SWAP, HK_SHADER, HK_TOGGLE, HK_REWIND_TOGGLE, HK_FF_TOGGLE, HK_MENU, HK_FPS, HK_COUNT };
+ * turns Show FPS on and off (show_fps; no button at first). HK_SLOT_NEXT
+ * and HK_SLOT_PREV step the pause menu's save slot (no button at first). */
+enum { HK_QUIT, HK_GAME, HK_SAVE, HK_LOAD, HK_BAR, HK_SWAP, HK_SHADER, HK_TOGGLE, HK_REWIND_TOGGLE, HK_FF_TOGGLE, HK_MENU, HK_FPS, HK_SLOT_NEXT, HK_SLOT_PREV,
+       HK_COUNT };
 extern const char* const hotkeyNames[HK_COUNT]; /* quit (close the emulator), close_game, save_state, ... */
 /* Held buttons (issue #88): rewind and fast forward while a button is held,
  * on its own or with the hotkey button (rewind_button = l2,

@@ -121,6 +121,7 @@ How the Metroid map screens are tidied:
 | `hotkey_toggle` | `a` | Hotkey + this button turns the second screen's page or view by hand (see `toggle` under Second screen). |
 | `hotkey_rewind_toggle` | `none` | Hotkey + this button starts rewinding until it's pressed again (or `none`). |
 | `hotkey_fast_forward_toggle` | `none` | Hotkey + this button starts fast-forwarding until it's pressed again (or `none`). |
+| `hotkey_slot_next`, `hotkey_slot_prev` | `none` | Hotkey + this button picks the next / previous of the pause menu's save slots (0 to 9, round), the one its Save State and Load State use; a note shows the slot and when it was saved. |
 | `hotkey_menu` | `none` | Hotkey + this button opens the pause menu, as HOME does (for a pad whose HOME or BACK the system keeps, or to match another emulator's buttons). |
 | `hotkey_show_fps` | `none` | Hotkey + this button turns `show_fps` (the frame counter above the game) on and off, as the Speed page's Show FPS does; kept for the next time. |
 | `rewind_button` | `l2` | The button held to rewind, on its own or with the hotkey button (any of the buttons above but HOME and the hotkey button, or `none`). The game doesn't get it. |

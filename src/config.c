@@ -12,8 +12,8 @@
 const char* const filterNames[FILTER_COUNT] = { "0", "1", "scale2x", "scale4x", "hq2x", "mmpx", "xbr-lv2", "xbr-lv3", "omniscale" }; /* gba-ds.cfg's "smooth" */
 const char* const shaderNames[SH_COUNT] = { N_("off"), "grid", "scanlines", "soft", "subpixels-light", "subpixels", "subpixels-strong" };
 const char* const hotkeyNames[HK_COUNT] = { "quit", "close_game", "save_state", "load_state", "quick_menu", "swap_screens", "shader", "toggle",
-	                                          "rewind_toggle", "fast_forward_toggle", "menu", "show_fps" };
-static const char* const hotkeyDefaults[HK_COUNT] = { "start", "b", "r", "l", "x", "up", "down", "a", "none", "none", "none", "none" };
+	                                          "rewind_toggle", "fast_forward_toggle", "menu", "show_fps", "slot_next", "slot_prev" };
+static const char* const hotkeyDefaults[HK_COUNT] = { "start", "b", "r", "l", "x", "up", "down", "a", "none", "none", "none", "none", "none", "none" };
 const char* const holdNames[HOLD_COUNT] = { "rewind_button", "fast_forward_button" };
 static const char* const holdDefaults[HOLD_COUNT] = { "l2", "r2" };
 
@@ -573,7 +573,7 @@ void config_usage(const char* argv0) {
 	        "  --hotkey=home|select|start|l3|r3   the hotkey button, held with another for a shortcut\n"
 	        "  --hotkey-quit=BUTTON (and -close-game, -save-state, -load-state, -quick-menu, -swap-screens, -shader,\n"
 	        "                         -toggle, -rewind-toggle, -fast-forward-toggle, -menu,\n"
-	        "                         -show-fps)\n"
+	        "                         -show-fps, -slot-next, -slot-prev)\n"
 	        "                         each shortcut's button (a, b, x, y, l, r, l2, r2, select,\n"
 	        "                         start, l3, r3, up, down, left, right) or none\n"
 	        "  --rewind-button=BUTTON, --fast-forward-button=BUTTON   held to rewind / fast-forward\n"
