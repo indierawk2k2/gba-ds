@@ -7462,6 +7462,19 @@ static enum GameExit game_run_inner(Config* c, const char* rom, bool fromLibrary
 				case HK_BAR: bar_toggle(); break;
 				/* (the pause menu, as HOME: for a pad whose HOME the system keeps) */
 				case HK_MENU: open_menu(), comboOpened = true; break;
+				/* (the pause menu's slot, as its Save State and Load State) */
+				case HK_SLOT_SAVE:
+					if (state_save(gp.slot[stateSlot])) ui_osd("State saved to slot %d", stateSlot);
+					else ui_osd("Save failed.");
+					break;
+				case HK_SLOT_LOAD:
+					if (ra_hardcore()) ui_osd("Not in hardcore mode (Achievements)");
+					else if (!file_exists(gp.slot[stateSlot])) ui_osd("Nothing saved in slot %d yet", stateSlot);
+					else if (state_load(gp.slot[stateSlot])) { if (!stateWarned) ui_osd("Slot %d loaded", stateSlot); second_new_subject(); }
+					else if (stateLoadKind == STATE_FILE_OTHER_CORE) ui_osd("Saved by another emulator: can't load it");
+					else if (stateLoadKind == STATE_FILE_UNREADABLE) ui_osd("This state can't be read");
+					else ui_osd(load_failed_osd());
+					break;
 				/* (the pause menu's slot, as its slot row's arrows: which, and what's in it) */
 				case HK_SLOT_NEXT:
 				case HK_SLOT_PREV:
