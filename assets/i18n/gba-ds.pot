@@ -83,7 +83,7 @@ msgid_plural "%d RetroArch states here"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/game.c:4907 src/game.c:7136 src/game.c:7482 src/game.c:7488 ...
+#: src/game.c:4907 src/game.c:7136 src/game.c:7484 src/game.c:7490 ...
 #, c-format
 msgid "%s"
 msgstr ""
@@ -1044,11 +1044,11 @@ msgstr ""
 msgid "Fast forward (hold)"
 msgstr ""
 
-#: src/game.c:7500
+#: src/game.c:7502
 msgid "Fast forward is off in the settings."
 msgstr ""
 
-#: src/game.c:7499
+#: src/game.c:7501
 msgid "Fast forward isn't available in hardcore mode."
 msgstr ""
 
@@ -2057,7 +2057,7 @@ msgstr ""
 msgid "Nothing mapped"
 msgstr ""
 
-#: src/game.c:6151 src/game.c:7472
+#: src/game.c:6151 src/game.c:7474
 #, c-format
 msgid "Nothing saved in slot %d yet"
 msgstr ""
@@ -2597,11 +2597,11 @@ msgstr ""
 msgid "Rewind (hold)"
 msgstr ""
 
-#: src/game.c:7495
+#: src/game.c:7497
 msgid "Rewind is off in the settings."
 msgstr ""
 
-#: src/game.c:7494
+#: src/game.c:7496
 msgid "Rewind isn't available in hardcore mode."
 msgstr ""
 
@@ -2675,7 +2675,7 @@ msgstr ""
 msgid "Save failed"
 msgstr ""
 
-#: src/game.c:7121 src/game.c:7455 src/game.c:7468
+#: src/game.c:7121 src/game.c:7455 src/game.c:7470
 msgid "Save failed."
 msgstr ""
 
@@ -2724,7 +2724,7 @@ msgstr ""
 msgid "Save States: Shared with RetroArch"
 msgstr ""
 
-#: src/game.c:6161 src/game.c:7474
+#: src/game.c:6161 src/game.c:7476
 msgid "Saved by another emulator: can't load it"
 msgstr ""
 
@@ -2902,15 +2902,15 @@ msgstr ""
 msgid "Shader: LCD Grid"
 msgstr ""
 
-#: src/game.c:2810 src/game.c:7512
+#: src/game.c:2810 src/game.c:7514
 msgid "Shader: Off"
 msgstr ""
 
-#: src/game.c:7505
+#: src/game.c:7507
 msgid "Shader: Off (scaling filter)"
 msgstr ""
 
-#: src/game.c:7512
+#: src/game.c:7514
 msgid "Shader: On"
 msgstr ""
 
@@ -2950,11 +2950,11 @@ msgstr ""
 msgid "Show FPS on/off"
 msgstr ""
 
-#: src/game.c:3777 src/game.c:7488
+#: src/game.c:3777 src/game.c:7490
 msgid "Show FPS: Off"
 msgstr ""
 
-#: src/game.c:3777 src/game.c:7488
+#: src/game.c:3777 src/game.c:7490
 msgid "Show FPS: On"
 msgstr ""
 
@@ -3029,7 +3029,7 @@ msgstr ""
 msgid "Skipped in %d s if nothing is pressed"
 msgstr ""
 
-#: src/game.c:6154 src/game.c:7473
+#: src/game.c:6154 src/game.c:7475
 #, c-format
 msgid "Slot %d loaded"
 msgstr ""
@@ -3151,7 +3151,7 @@ msgstr ""
 msgid "State loaded."
 msgstr ""
 
-#: src/game.c:6140 src/game.c:7467
+#: src/game.c:6140 src/game.c:7469
 #, c-format
 msgid "State saved to slot %d"
 msgstr ""
@@ -3263,6 +3263,10 @@ msgstr ""
 
 #: src/game.c:579 src/game.c:694 src/game.c:700
 msgid "Take Screenshot"
+msgstr ""
+
+#: src/hotkeys.c:26
+msgid "Take screenshot"
 msgstr ""
 
 #: src/game.c:5899
@@ -3458,7 +3462,7 @@ msgstr ""
 msgid "This is v%s. Look for a new version, and download and install it."
 msgstr ""
 
-#: src/game.c:6163 src/game.c:7475
+#: src/game.c:6163 src/game.c:7477
 msgid "This state can't be read"
 msgstr ""
 

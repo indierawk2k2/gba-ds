@@ -23,7 +23,7 @@ static const char* const actionTitles[HK_COUNT] = { N_("Close emulator"), N_("Cl
                                                     N_("Toggle selected shader"), N_("Turn second screen"), N_("Rewind on/off"), N_("Fast forward on/off"),
                                                     N_("Open pause menu"), N_("Show FPS on/off"),
                                                     N_("Next state slot"), N_("Previous state slot"),
-                                                    N_("Save state to slot"), N_("Load state from slot")};
+                                                    N_("Save state to slot"), N_("Load state from slot"), N_("Take screenshot")};
 static const char* const holdTitles[HOLD_COUNT] = { N_("Rewind (hold)"), N_("Fast forward (hold)")};
 
 static int btn_by_name(const char* s) {
@@ -98,7 +98,7 @@ static const SDL_Color C_GOLD = { 232, 200, 120, 255 };
 enum { E_MOD = 0, E_ACT = 1, E_HOLD = 1 + HK_COUNT, N_LIST = 1 + HK_COUNT + HOLD_COUNT };
 static const int listOrder[N_LIST] = { E_MOD, E_ACT + HK_QUIT, E_ACT + HK_GAME, E_ACT + HK_SAVE, E_ACT + HK_LOAD, E_ACT + HK_SLOT_SAVE,
 	                                   E_ACT + HK_SLOT_LOAD, E_ACT + HK_SLOT_PREV, E_ACT + HK_SLOT_NEXT, E_ACT + HK_BAR, E_ACT + HK_MENU,
-	                                   E_ACT + HK_SWAP, E_ACT + HK_SHADER, E_ACT + HK_TOGGLE, E_ACT + HK_FPS, E_HOLD + HOLD_REWIND,
+	                                   E_ACT + HK_SWAP, E_ACT + HK_SHADER, E_ACT + HK_TOGGLE, E_ACT + HK_FPS, E_ACT + HK_SHOT, E_HOLD + HOLD_REWIND,
 	                                   E_ACT + HK_REWIND_TOGGLE, E_HOLD + HOLD_FF, E_ACT + HK_FF_TOGGLE };
 enum { P_RESET = N_LIST, P_DONE, N_POS };
 #define LIST_VIS 8 /* rows shown at once */

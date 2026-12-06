@@ -34,9 +34,11 @@ extern const char* const shaderNames[SH_COUNT]; /* gba-ds.cfg's names: off, grid
  * turns Show FPS on and off (show_fps; no button at first). HK_SLOT_NEXT
  * and HK_SLOT_PREV step the pause menu's save slot, HK_SLOT_SAVE and
  * HK_SLOT_LOAD save to it and load it, as its Save State and Load State
- * (not the quick state HK_SAVE and HK_LOAD use; no button at first). */
+ * (not the quick state HK_SAVE and HK_LOAD use; no button at first).
+ * HK_SHOT takes a screenshot, as the pause menu's Take Screenshot (no
+ * button at first). */
 enum { HK_QUIT, HK_GAME, HK_SAVE, HK_LOAD, HK_BAR, HK_SWAP, HK_SHADER, HK_TOGGLE, HK_REWIND_TOGGLE, HK_FF_TOGGLE, HK_MENU, HK_FPS, HK_SLOT_NEXT, HK_SLOT_PREV,
-       HK_SLOT_SAVE, HK_SLOT_LOAD, HK_COUNT };
+       HK_SLOT_SAVE, HK_SLOT_LOAD, HK_SHOT, HK_COUNT };
 extern const char* const hotkeyNames[HK_COUNT]; /* quit (close the emulator), close_game, save_state, ... */
 /* Held buttons (issue #88): rewind and fast forward while a button is held,
  * on its own or with the hotkey button (rewind_button = l2,
