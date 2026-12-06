@@ -83,7 +83,7 @@ msgid_plural "%d RetroArch states here"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/game.c:4907 src/game.c:7136 src/game.c:7478 src/game.c:7485 ...
+#: src/game.c:4907 src/game.c:7136 src/game.c:7480 src/game.c:7487 ...
 #, c-format
 msgid "%s"
 msgstr ""
@@ -98,22 +98,22 @@ msgstr ""
 msgid "%s (beside the ROM)"
 msgstr ""
 
-#: src/hotkeys.c:193
+#: src/hotkeys.c:194
 #, c-format
 msgid "%s as the hotkey button, with Start, B, R1, L1, X, Up, Down and A; L2 and R2 held"
 msgstr ""
 
-#: src/hotkeys.c:230 src/hotkeys.c:235
+#: src/hotkeys.c:231 src/hotkeys.c:236
 #, c-format
 msgid "%s has no button now"
 msgstr ""
 
-#: src/hotkeys.c:229
+#: src/hotkeys.c:230
 #, c-format
 msgid "%s is now Start + Select"
 msgstr ""
 
-#: src/hotkeys.c:240
+#: src/hotkeys.c:241
 #, c-format
 msgid "%s opens the menu: press another button"
 msgstr ""
@@ -123,7 +123,7 @@ msgstr ""
 msgid "%s v%s. Restarting..."
 msgstr ""
 
-#: src/hotkeys.c:254 src/hotkeys.c:264
+#: src/hotkeys.c:255 src/hotkeys.c:265
 #, c-format
 msgid "%s was %s's: that has no button now"
 msgstr ""
@@ -133,7 +133,7 @@ msgstr ""
 msgid "%s, %s"
 msgstr ""
 
-#: src/hotkeys.c:184
+#: src/hotkeys.c:185
 #, c-format
 msgid "%s, Select, Start, L3 or R3. Tap to keep it as it is"
 msgstr ""
@@ -473,7 +473,7 @@ msgstr ""
 msgid "Back online"
 msgstr ""
 
-#: src/hotkeys.c:407
+#: src/hotkeys.c:408
 #, c-format
 msgid "Back to %s and the buttons it started with"
 msgstr ""
@@ -930,7 +930,7 @@ msgstr ""
 msgid "DMG"
 msgstr ""
 
-#: src/game.c:1965 src/game.c:3092 src/hotkeys.c:147
+#: src/game.c:1965 src/game.c:3092 src/hotkeys.c:148
 msgid "Done"
 msgstr ""
 
@@ -1040,15 +1040,15 @@ msgstr ""
 msgid "Fast forward"
 msgstr ""
 
-#: src/hotkeys.c:24
+#: src/hotkeys.c:25
 msgid "Fast forward (hold)"
 msgstr ""
 
-#: src/game.c:7473
+#: src/game.c:7475
 msgid "Fast forward is off in the settings."
 msgstr ""
 
-#: src/game.c:7472
+#: src/game.c:7474
 msgid "Fast forward isn't available in hardcore mode."
 msgstr ""
 
@@ -1479,7 +1479,7 @@ msgstr ""
 msgid "Heavy: not yet tried on this device's graphics chip, so it may not run at full speed."
 msgstr ""
 
-#: src/hotkeys.c:189
+#: src/hotkeys.c:190
 msgid "Held on its own or with the hotkey button. The game doesn't get this button"
 msgstr ""
 
@@ -1519,11 +1519,11 @@ msgstr ""
 msgid "HOME key only"
 msgstr ""
 
-#: src/hotkeys.c:112
+#: src/hotkeys.c:113
 msgid "Hotkey button"
 msgstr ""
 
-#: src/hotkeys.c:139 src/library.c:2451
+#: src/hotkeys.c:140 src/library.c:2451
 msgid "Hotkeys"
 msgstr ""
 
@@ -1563,7 +1563,7 @@ msgstr ""
 msgid "hue"
 msgstr ""
 
-#: src/hotkeys.c:140
+#: src/hotkeys.c:141
 msgid "In a game, hold the hotkey button and press another"
 msgstr ""
 
@@ -1624,12 +1624,12 @@ msgstr ""
 msgid "Keep saves next to the games"
 msgstr ""
 
-#: src/hotkeys.c:183
+#: src/hotkeys.c:184
 #, c-format
 msgid "Kept as it was in %d s if nothing is pressed"
 msgstr ""
 
-#: src/hotkeys.c:195
+#: src/hotkeys.c:196
 msgid "Kept for every game"
 msgstr ""
 
@@ -1969,7 +1969,7 @@ msgstr ""
 msgid "No supported games in"
 msgstr ""
 
-#: src/config.c:620 src/hotkeys.c:159
+#: src/config.c:620 src/hotkeys.c:160
 msgid "None"
 msgstr ""
 
@@ -2186,6 +2186,10 @@ msgstr ""
 msgid "Only when your two screens differ in shape. Experimental."
 msgstr ""
 
+#: src/hotkeys.c:24
+msgid "Open pause menu"
+msgstr ""
+
 #: src/hotkeys.c:22
 msgid "Open quick menu"
 msgstr ""
@@ -2349,7 +2353,7 @@ msgstr ""
 msgid "Press %s"
 msgstr ""
 
-#: src/hotkeys.c:157
+#: src/hotkeys.c:158
 msgid "Press a button"
 msgstr ""
 
@@ -2365,7 +2369,7 @@ msgstr ""
 msgid "Press Back to finish, keeping the keys set so far"
 msgstr ""
 
-#: src/hotkeys.c:191
+#: src/hotkeys.c:192
 msgid "Press once to start, again to stop"
 msgstr ""
 
@@ -2464,7 +2468,7 @@ msgstr ""
 msgid "Refresh cheats from libretro"
 msgstr ""
 
-#: src/hotkeys.c:147
+#: src/hotkeys.c:148
 msgid "Reset"
 msgstr ""
 
@@ -2577,15 +2581,15 @@ msgstr ""
 msgid "Rewind"
 msgstr ""
 
-#: src/hotkeys.c:24
+#: src/hotkeys.c:25
 msgid "Rewind (hold)"
 msgstr ""
 
-#: src/game.c:7468
+#: src/game.c:7470
 msgid "Rewind is off in the settings."
 msgstr ""
 
-#: src/game.c:7467
+#: src/game.c:7469
 msgid "Rewind isn't available in hardcore mode."
 msgstr ""
 
@@ -2833,7 +2837,7 @@ msgstr ""
 msgid "Select"
 msgstr ""
 
-#: src/hotkeys.c:187
+#: src/hotkeys.c:188
 msgid "Select or Start still reach the game when tapped on their own, L3 still opens the quick menu"
 msgstr ""
 
@@ -2882,15 +2886,15 @@ msgstr ""
 msgid "Shader: LCD Grid"
 msgstr ""
 
-#: src/game.c:2810 src/game.c:7485
+#: src/game.c:2810 src/game.c:7487
 msgid "Shader: Off"
 msgstr ""
 
-#: src/game.c:7478
+#: src/game.c:7480
 msgid "Shader: Off (scaling filter)"
 msgstr ""
 
-#: src/game.c:7485
+#: src/game.c:7487
 msgid "Shader: On"
 msgstr ""
 
@@ -3265,7 +3269,7 @@ msgstr ""
 msgid "Tap the touchscreen to skip a button this device doesn't have"
 msgstr ""
 
-#: src/hotkeys.c:185
+#: src/hotkeys.c:186
 msgid "Tap to set none"
 msgstr ""
 
@@ -3299,7 +3303,7 @@ msgstr ""
 msgid "That's inside GBA DS's own folder: choose one outside it."
 msgstr ""
 
-#: src/hotkeys.c:244
+#: src/hotkeys.c:245
 msgid "That's the hotkey button: press another"
 msgstr ""
 
@@ -3331,7 +3335,7 @@ msgstr ""
 msgid "The GBA DS logo in the generated bezel."
 msgstr ""
 
-#: src/hotkeys.c:213
+#: src/hotkeys.c:214
 #, c-format
 msgid "The hotkey button can be %s, Select, Start, L3 or R3"
 msgstr ""

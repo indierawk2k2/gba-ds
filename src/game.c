@@ -5449,7 +5449,7 @@ static void set_shader(int sh) {
 static void hotkeys_setup(void) {
 	hotkeys_resolve(cfg, &hkMod, hkBtn, true);
 	hotkeys_resolve_holds(cfg, hkMod, hkHold, true);
-	char line[400];
+	char line[700];
 	int n = snprintf(line, sizeof(line), "hotkey: %s +", hotkeyBtnNames[hkMod]);
 	for (int i = 0; i < HK_COUNT && n < (int) sizeof(line); ++i)
 		n += snprintf(line + n, sizeof(line) - n, " %s %s,", hotkeyNames[i], hkBtn[i] >= 0 ? hotkeyBtnNames[hkBtn[i]] : "none");
@@ -7460,6 +7460,8 @@ static enum GameExit game_run_inner(Config* c, const char* rom, bool fromLibrary
 					else ui_osd(load_failed_osd());
 					break;
 				case HK_BAR: bar_toggle(); break;
+				/* (the pause menu, as HOME: for a pad whose HOME the system keeps) */
+				case HK_MENU: open_menu(), comboOpened = true; break;
 				case HK_SWAP: swap_screens(); break;
 				case HK_TOGGLE: if (ww.dial) ww_switch(); else toggle_press(); break;
 				/* (on until pressed again; the other one stops) */
